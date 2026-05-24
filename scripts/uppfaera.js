@@ -90,7 +90,7 @@ async function main() {
   
   const hluti1 = await fetchForList(fetch, apiKey, SVEITARFELOG_1, 1);
   console.log('Bíð 5 sekúndur...');
-  await new Promise(r => setTimeout(r, 5000));
+  await new Promise(r => setTimeout(r, 60000));
   const hluti2 = await fetchForList(fetch, apiKey, SVEITARFELOG_2, 2);
 
   const sveitarfelog = [...hluti1, ...hluti2];
